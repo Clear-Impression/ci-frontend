@@ -1,0 +1,17 @@
+.hero::before {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(ellipse at 90% 105%, rgb(108 63 184 / 45%), transparent 60%);
+  content: '';
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero::before {
+    animation: settle 750ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+}
+
+@keyframes settle {
+  from { transform: translateX(5%); }
+}
